@@ -1,0 +1,100 @@
+name: Windows Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+concurrency:
+  group: windows-release-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install pinned dependencies
+        shell: pwsh
+        run: |
+          [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+
+      - name: Run offline tests
+        shell: pwsh
+        run: |
+          [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
+          python -m unittest discover -s tests -p "test_*.py" -v
+
+      - name: Verify templates
+        shell: pwsh
+        run: |
+          [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
+          python tools/check_templates.py
+
+      - name: Prepare embedded release runtime
+        shell: pwsh
+        env:
+          RELEASE_TAG: ${{ github.ref_name }}
+        run: |
+          [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
+          python -m ok.update.inline_ok_requirements --tag "$env:RELEASE_TAG"
+
+      - name: Resolve public repository URL for PyAppify
+        shell: pwsh
+        env:
+          REPOSITORY_URL: ${{ github.server_url }}/${{ github.repository }}.git
+        run: |
+          $path = "pyappify.yml"
+          $content = [System.IO.File]::ReadAllText($path, [System.Text.Encoding]::UTF8)
+          if (-not $content.Contains("__REPOSITORY_URL__")) {
+            throw "pyappify.yml is missing the __REPOSITORY_URL__ placeholder"
+          }
+          $content = $content.Replace("__REPOSITORY_URL__", $env:REPOSITORY_URL)
+          [System.IO.File]::WriteAllText($path, $content, [System.Text.UTF8Encoding]::new($false))
+
+      - name: Build offline installer and portable ZIP
+        id: package
+        uses: ok-oldking/pyappify-action@b5cdc88a19d855e43e60810f1d93e1638f991323 # v1.1.12
+        with:
+          version: "v2.0.1"
+          package_zip: true
+          package_zip_format: "zip"
+          add_version_name: true
+
+      - name: Upload package artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: windows-packages-${{ github.ref_name }}
+          path: |
+            pyappify_dist/*
+            pyappify_release_notes.md
+          if-no-files-found: error
+          retention-days: 7
+
+      - name: Publish GitHub Release
+        uses: softprops/action-gh-release@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          body_path: pyappify_release_notes.md
+          files: pyappify_dist/*
+          draft: false
+          prerelease: ${{ contains(github.ref_name, '-') }}

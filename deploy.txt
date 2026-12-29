@@ -1,0 +1,12 @@
+# Runtime files selected by PyAppify. Test fixtures, authoring screenshots,
+# developer tools, logs and local settings are intentionally not shipped.
+assets
+tasks
+config.py
+launcher_common.py
+start_gui.py
+requirements.txt
+pyappify.yml
+README.md
+CHANGELOG.md
+LICENSE

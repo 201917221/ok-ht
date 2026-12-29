@@ -1,0 +1,55 @@
+# Reproducible Windows x64 / CPython 3.12 dependency set.
+# Keep this list flattened: ok-script and pyappify are inlined into the packaged
+# application by ok.update.inline_ok_requirements, which removes those two names
+# from requirements.txt. Their remaining pinned dependencies still get installed.
+annotated-types==0.8.0
+anyio==4.16.0
+attrs==26.1.0
+certifi==2026.11.20
+cffi==2.1.1
+charset-normalizer==3.5.3
+click==8.5.1
+comtypes==1.5.1
+cryptography==51.0.1
+dulwich==1.2.22
+h11==0.16.0
+httpcore2==2.18.2
+httpx2==2.18.2
+idna==3.22
+jsonschema==4.26.0
+jsonschema-specifications==2025.9.1
+mcp==2.3.0
+mcp-types==2.3.0
+mouse==0.7.1
+numpy==2.5.5
+ok-d3dshot==0.1.5
+ok-pyside-minimal==6.12.1
+ok-script==3.0.34
+OpenCC==1.2.0
+opencv-python==5.1.0.95
+opentelemetry-api==1.46.2
+pillow==13.0.0
+psutil==7.2.2
+pyappify==1.0.30
+pycaw==20240210
+pycparser==3.12
+pydantic==2.14.4
+pydantic_core==2.50.5
+PyDirectInput==1.0.4
+PyJWT==2.15.1
+pynput==1.8.2
+python-multipart==0.0.37
+pywin32==311
+referencing==0.37.0
+requests==2.34.2
+rpds-py==2026.9.1
+shiboken6==6.12.1
+six==1.17.0
+sse-starlette==4.0.1
+starlette==1.11.2
+truststore==0.10.5
+typing-inspection==0.4.5
+typing_extensions==4.16.0
+urllib3==2.8.1
+uvicorn==0.58.0
+websockets==17.4

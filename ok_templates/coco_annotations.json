@@ -1,0 +1,1892 @@
+{
+  "images": [
+    {
+      "id": 1,
+      "file_name": "boss-carousel-01.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 2,
+      "file_name": "boss-carousel-08.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 3,
+      "file_name": "boss-carousel-14.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 4,
+      "file_name": "boss-carousel-18.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 5,
+      "file_name": "boss-carousel-22.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 6,
+      "file_name": "boss-carousel-26.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 7,
+      "file_name": "boss-carousel-31.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 9,
+      "file_name": "world-boss-detail-go.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 10,
+      "file_name": "world-boss-map-actions.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 11,
+      "file_name": "world-boss-arrived.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 12,
+      "file_name": "carousel-normal-mid.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 13,
+      "file_name": "carousel-normal-left.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 14,
+      "file_name": "carousel-regular-anchor.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 15,
+      "file_name": "synthetic-up-jidong_jijia.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 16,
+      "file_name": "synthetic-up-suobeike.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 17,
+      "file_name": "synthetic-up-babaluosa.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 18,
+      "file_name": "synthetic-up-luqiya.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 19,
+      "file_name": "synthetic-up-lundier.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 20,
+      "file_name": "synthetic-up-magema.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 21,
+      "file_name": "synthetic-up-abisi_yiwa.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 22,
+      "file_name": "synthetic-up-jinghe_zhongti.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 23,
+      "file_name": "synthetic-up-abisi_haila.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 24,
+      "file_name": "synthetic-up-abisi_siqila.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 25,
+      "file_name": "synthetic-up-abisi_habola.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 26,
+      "file_name": "synthetic-up-abisi_nakeya.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 27,
+      "file_name": "synthetic-up-zhuyan.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 30,
+      "file_name": "synthetic-up-huiming_chajiao.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 31,
+      "file_name": "synthetic-up-huiming_xingtian.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 32,
+      "file_name": "synthetic-up-feilian.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 33,
+      "file_name": "synthetic-up-yingzhao.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 34,
+      "file_name": "synthetic-up-zhendianqiu_alpha.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 35,
+      "file_name": "synthetic-up-huanxie.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 36,
+      "file_name": "synthetic-up-diyu_mount.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 37,
+      "file_name": "synthetic-up-hanweizhe_zhongpao.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 38,
+      "file_name": "synthetic-up-quanjue_zhiyan.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 39,
+      "file_name": "synthetic-up-huanghouchong.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 40,
+      "file_name": "synthetic-up-zaie_5.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 41,
+      "file_name": "synthetic-up-liebao_3_xianfeng.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 42,
+      "file_name": "synthetic-up-shenen_tiewei.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 43,
+      "file_name": "synthetic-up-gangzhong_zhinai.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 44,
+      "file_name": "synthetic-up-weilierduo_gamma.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 45,
+      "file_name": "synthetic-up-diyu_butterfly.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 46,
+      "file_name": "chest-interact-prompt.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 47,
+      "file_name": "chest-break-options.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 48,
+      "file_name": "chest-force-key-confirm.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 49,
+      "file_name": "chest-interact-prompt-lundier.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 50,
+      "file_name": "chest-force-options-red.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 51,
+      "file_name": "chest-force-options-frame.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 52,
+      "file_name": "boss-card-respawning.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 53,
+      "file_name": "chest-interact-prompt-taiji.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 54,
+      "file_name": "chest-force-options-red-warm.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 55,
+      "file_name": "chest-force-options-red-text.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 56,
+      "file_name": "map-chest-menu-apophis.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 57,
+      "file_name": "map-chest-detail-apophis.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 58,
+      "file_name": "carousel-normal-xuanya.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 59,
+      "file_name": "carousel-gold-taotie.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 60,
+      "file_name": "map-taotie-chest-icon.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 61,
+      "file_name": "chest-interact-prompt-secret-cube.png",
+      "width": 2560,
+      "height": 1440
+    },
+    {
+      "id": 62,
+      "file_name": "chest-force-options-secret-cube.png",
+      "width": 2560,
+      "height": 1440
+    }
+  ],
+  "annotations": [
+    {
+      "id": 8,
+      "image_id": 2,
+      "category_id": 8,
+      "bbox": [
+        254.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 9,
+      "image_id": 2,
+      "category_id": 9,
+      "bbox": [
+        589.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 10,
+      "image_id": 2,
+      "category_id": 10,
+      "bbox": [
+        924.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 11,
+      "image_id": 2,
+      "category_id": 11,
+      "bbox": [
+        1259.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 12,
+      "image_id": 2,
+      "category_id": 12,
+      "bbox": [
+        1594.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 13,
+      "image_id": 2,
+      "category_id": 13,
+      "bbox": [
+        1929.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 14,
+      "image_id": 3,
+      "category_id": 14,
+      "bbox": [
+        969.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 15,
+      "image_id": 3,
+      "category_id": 15,
+      "bbox": [
+        1304.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 16,
+      "image_id": 3,
+      "category_id": 16,
+      "bbox": [
+        1639.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 17,
+      "image_id": 3,
+      "category_id": 17,
+      "bbox": [
+        1974.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 37,
+      "image_id": 9,
+      "category_id": 35,
+      "bbox": [
+        2328.0,
+        706.0,
+        210.0,
+        220.0
+      ],
+      "area": 46200.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 38,
+      "image_id": 10,
+      "category_id": 36,
+      "bbox": [
+        2120.0,
+        1090.0,
+        404.0,
+        74.0
+      ],
+      "area": 29896.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 39,
+      "image_id": 11,
+      "category_id": 37,
+      "bbox": [
+        2478.0,
+        92.0,
+        43.0,
+        32.0
+      ],
+      "area": 1376.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 40,
+      "image_id": 6,
+      "category_id": 26,
+      "bbox": [
+        744.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 41,
+      "image_id": 6,
+      "category_id": 27,
+      "bbox": [
+        1079.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 42,
+      "image_id": 6,
+      "category_id": 28,
+      "bbox": [
+        1414.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 43,
+      "image_id": 6,
+      "category_id": 29,
+      "bbox": [
+        1749.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 44,
+      "image_id": 6,
+      "category_id": 30,
+      "bbox": [
+        2084.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 49,
+      "image_id": 7,
+      "category_id": 31,
+      "bbox": [
+        1481.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 50,
+      "image_id": 7,
+      "category_id": 32,
+      "bbox": [
+        1816.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 51,
+      "image_id": 7,
+      "category_id": 39,
+      "bbox": [
+        2151.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 52,
+      "image_id": 4,
+      "category_id": 18,
+      "bbox": [
+        1014.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 53,
+      "image_id": 4,
+      "category_id": 19,
+      "bbox": [
+        1349.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 54,
+      "image_id": 4,
+      "category_id": 20,
+      "bbox": [
+        1684.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 55,
+      "image_id": 1,
+      "category_id": 1,
+      "bbox": [
+        143.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 56,
+      "image_id": 1,
+      "category_id": 2,
+      "bbox": [
+        478.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 57,
+      "image_id": 1,
+      "category_id": 3,
+      "bbox": [
+        813.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 58,
+      "image_id": 1,
+      "category_id": 4,
+      "bbox": [
+        1148.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 59,
+      "image_id": 1,
+      "category_id": 5,
+      "bbox": [
+        1483.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 60,
+      "image_id": 1,
+      "category_id": 7,
+      "bbox": [
+        2153.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 61,
+      "image_id": 5,
+      "category_id": 22,
+      "bbox": [
+        1059.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 62,
+      "image_id": 5,
+      "category_id": 23,
+      "bbox": [
+        1394.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 63,
+      "image_id": 5,
+      "category_id": 25,
+      "bbox": [
+        2064.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 64,
+      "image_id": 12,
+      "category_id": 40,
+      "bbox": [
+        728.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 65,
+      "image_id": 12,
+      "category_id": 41,
+      "bbox": [
+        1733.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 66,
+      "image_id": 13,
+      "category_id": 42,
+      "bbox": [
+        1819.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 67,
+      "image_id": 14,
+      "category_id": 43,
+      "bbox": [
+        143.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 68,
+      "image_id": 14,
+      "category_id": 44,
+      "bbox": [
+        478.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 131,
+      "image_id": 15,
+      "category_id": 45,
+      "bbox": [
+        813.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 132,
+      "image_id": 16,
+      "category_id": 46,
+      "bbox": [
+        1148.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 133,
+      "image_id": 17,
+      "category_id": 47,
+      "bbox": [
+        1483.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 134,
+      "image_id": 18,
+      "category_id": 48,
+      "bbox": [
+        1819.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 135,
+      "image_id": 19,
+      "category_id": 49,
+      "bbox": [
+        2153.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 136,
+      "image_id": 20,
+      "category_id": 50,
+      "bbox": [
+        254.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 137,
+      "image_id": 21,
+      "category_id": 51,
+      "bbox": [
+        589.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 138,
+      "image_id": 22,
+      "category_id": 52,
+      "bbox": [
+        924.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 139,
+      "image_id": 23,
+      "category_id": 53,
+      "bbox": [
+        1259.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 140,
+      "image_id": 24,
+      "category_id": 54,
+      "bbox": [
+        1594.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 141,
+      "image_id": 25,
+      "category_id": 55,
+      "bbox": [
+        1929.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 142,
+      "image_id": 26,
+      "category_id": 56,
+      "bbox": [
+        969.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 143,
+      "image_id": 27,
+      "category_id": 57,
+      "bbox": [
+        1304.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 146,
+      "image_id": 30,
+      "category_id": 60,
+      "bbox": [
+        1014.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 147,
+      "image_id": 31,
+      "category_id": 61,
+      "bbox": [
+        1349.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 148,
+      "image_id": 32,
+      "category_id": 62,
+      "bbox": [
+        1684.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 149,
+      "image_id": 33,
+      "category_id": 63,
+      "bbox": [
+        728.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 150,
+      "image_id": 34,
+      "category_id": 64,
+      "bbox": [
+        1059.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 151,
+      "image_id": 35,
+      "category_id": 65,
+      "bbox": [
+        1394.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 152,
+      "image_id": 36,
+      "category_id": 66,
+      "bbox": [
+        1733.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 153,
+      "image_id": 37,
+      "category_id": 67,
+      "bbox": [
+        2064.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 154,
+      "image_id": 38,
+      "category_id": 68,
+      "bbox": [
+        744.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 155,
+      "image_id": 39,
+      "category_id": 69,
+      "bbox": [
+        1079.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 156,
+      "image_id": 40,
+      "category_id": 70,
+      "bbox": [
+        1414.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 157,
+      "image_id": 41,
+      "category_id": 71,
+      "bbox": [
+        1749.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 158,
+      "image_id": 42,
+      "category_id": 72,
+      "bbox": [
+        2084.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 159,
+      "image_id": 43,
+      "category_id": 73,
+      "bbox": [
+        1481.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 160,
+      "image_id": 44,
+      "category_id": 74,
+      "bbox": [
+        1816.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 161,
+      "image_id": 45,
+      "category_id": 75,
+      "bbox": [
+        2151.0,
+        1084.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 162,
+      "image_id": 46,
+      "category_id": 76,
+      "bbox": [
+        1370.0,
+        690.0,
+        330.0,
+        95.0
+      ],
+      "area": 31350.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 163,
+      "image_id": 47,
+      "category_id": 77,
+      "bbox": [
+        2090.0,
+        980.0,
+        390.0,
+        85.0
+      ],
+      "area": 33150.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 164,
+      "image_id": 48,
+      "category_id": 78,
+      "bbox": [
+        1496.0,
+        716.0,
+        390.0,
+        108.0
+      ],
+      "area": 42120.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 165,
+      "image_id": 49,
+      "category_id": 79,
+      "bbox": [
+        1515.0,
+        705.0,
+        225.0,
+        65.0
+      ],
+      "area": 14625.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 166,
+      "image_id": 50,
+      "category_id": 80,
+      "bbox": [
+        2020.0,
+        535.0,
+        470.0,
+        140.0
+      ],
+      "area": 65800.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 167,
+      "image_id": 51,
+      "category_id": 81,
+      "bbox": [
+        1620.0,
+        635.0,
+        500.0,
+        135.0
+      ],
+      "area": 67500.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 168,
+      "image_id": 52,
+      "category_id": 82,
+      "bbox": [
+        1074.0,
+        1307.0,
+        78.0,
+        36.0
+      ],
+      "area": 2808.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 169,
+      "image_id": 53,
+      "category_id": 83,
+      "bbox": [
+        1510.0,
+        716.0,
+        235.0,
+        60.0
+      ],
+      "area": 14100.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 170,
+      "image_id": 54,
+      "category_id": 84,
+      "bbox": [
+        2020.0,
+        535.0,
+        470.0,
+        140.0
+      ],
+      "area": 65800.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 171,
+      "image_id": 55,
+      "category_id": 85,
+      "bbox": [
+        2184.0,
+        582.0,
+        200.0,
+        56.0
+      ],
+      "area": 11200.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 172,
+      "image_id": 56,
+      "category_id": 86,
+      "bbox": [
+        1828.0,
+        772.0,
+        184.0,
+        40.0
+      ],
+      "area": 7360.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 173,
+      "image_id": 57,
+      "category_id": 87,
+      "bbox": [
+        2000.0,
+        300.0,
+        220.0,
+        58.0
+      ],
+      "area": 12760.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 174,
+      "image_id": 57,
+      "category_id": 88,
+      "bbox": [
+        1884.0,
+        1102.0,
+        632.0,
+        60.0
+      ],
+      "area": 37920.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 175,
+      "image_id": 58,
+      "category_id": 89,
+      "bbox": [
+        1806.0,
+        1086.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 176,
+      "image_id": 59,
+      "category_id": 90,
+      "bbox": [
+        2141.0,
+        1086.0,
+        280.0,
+        52.0
+      ],
+      "area": 14560.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 177,
+      "image_id": 60,
+      "category_id": 91,
+      "bbox": [
+        1390.0,
+        888.0,
+        48.0,
+        53.0
+      ],
+      "area": 2544.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 178,
+      "image_id": 61,
+      "category_id": 92,
+      "bbox": [
+        1508.0,
+        708.0,
+        152.0,
+        52.0
+      ],
+      "area": 7904.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 179,
+      "image_id": 62,
+      "category_id": 93,
+      "bbox": [
+        1815.0,
+        683.0,
+        220.0,
+        58.0
+      ],
+      "area": 12760.0,
+      "iscrowd": 0
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "boss_card_luobeilag",
+      "supercategory": ""
+    },
+    {
+      "id": 2,
+      "name": "boss_card_apophis",
+      "supercategory": ""
+    },
+    {
+      "id": 3,
+      "name": "boss_card_jidong_jijia",
+      "supercategory": ""
+    },
+    {
+      "id": 4,
+      "name": "boss_card_suobeike",
+      "supercategory": ""
+    },
+    {
+      "id": 5,
+      "name": "boss_card_babaluosa",
+      "supercategory": ""
+    },
+    {
+      "id": 7,
+      "name": "boss_card_lundier",
+      "supercategory": ""
+    },
+    {
+      "id": 8,
+      "name": "boss_card_magema",
+      "supercategory": ""
+    },
+    {
+      "id": 9,
+      "name": "boss_card_abisi_yiwa",
+      "supercategory": ""
+    },
+    {
+      "id": 10,
+      "name": "boss_card_jinghe_zhongti",
+      "supercategory": ""
+    },
+    {
+      "id": 11,
+      "name": "boss_card_abisi_haila",
+      "supercategory": ""
+    },
+    {
+      "id": 12,
+      "name": "boss_card_abisi_siqila",
+      "supercategory": ""
+    },
+    {
+      "id": 13,
+      "name": "boss_card_abisi_habola",
+      "supercategory": ""
+    },
+    {
+      "id": 14,
+      "name": "boss_card_abisi_nakeya",
+      "supercategory": ""
+    },
+    {
+      "id": 15,
+      "name": "boss_card_zhuyan",
+      "supercategory": ""
+    },
+    {
+      "id": 16,
+      "name": "boss_card_mingchang_xuanya",
+      "supercategory": ""
+    },
+    {
+      "id": 17,
+      "name": "boss_card_huiming_taotie",
+      "supercategory": ""
+    },
+    {
+      "id": 18,
+      "name": "boss_card_huiming_chajiao",
+      "supercategory": ""
+    },
+    {
+      "id": 19,
+      "name": "boss_card_huiming_xingtian",
+      "supercategory": ""
+    },
+    {
+      "id": 20,
+      "name": "boss_card_feilian",
+      "supercategory": ""
+    },
+    {
+      "id": 22,
+      "name": "boss_card_zhendianqiu_alpha",
+      "supercategory": ""
+    },
+    {
+      "id": 23,
+      "name": "boss_card_huanxie",
+      "supercategory": ""
+    },
+    {
+      "id": 25,
+      "name": "boss_card_hanweizhe_zhongpao",
+      "supercategory": ""
+    },
+    {
+      "id": 26,
+      "name": "boss_card_quanjue_zhiyan",
+      "supercategory": ""
+    },
+    {
+      "id": 27,
+      "name": "boss_card_huanghouchong",
+      "supercategory": ""
+    },
+    {
+      "id": 28,
+      "name": "boss_card_zaie_5",
+      "supercategory": ""
+    },
+    {
+      "id": 29,
+      "name": "boss_card_liebao_3_xianfeng",
+      "supercategory": ""
+    },
+    {
+      "id": 30,
+      "name": "boss_card_shenen_tiewei",
+      "supercategory": ""
+    },
+    {
+      "id": 31,
+      "name": "boss_card_gangzhong_zhinai",
+      "supercategory": ""
+    },
+    {
+      "id": 32,
+      "name": "boss_card_weilierduo_gamma",
+      "supercategory": ""
+    },
+    {
+      "id": 35,
+      "name": "boss_go_button",
+      "supercategory": ""
+    },
+    {
+      "id": 36,
+      "name": "boss_divine_descent_button",
+      "supercategory": ""
+    },
+    {
+      "id": 37,
+      "name": "world_hud_esc_keycap",
+      "supercategory": ""
+    },
+    {
+      "id": 39,
+      "name": "boss_card_diyu_butterfly",
+      "supercategory": ""
+    },
+    {
+      "id": 40,
+      "name": "boss_card_yingzhao",
+      "supercategory": ""
+    },
+    {
+      "id": 41,
+      "name": "boss_card_diyu_mount",
+      "supercategory": ""
+    },
+    {
+      "id": 42,
+      "name": "boss_card_luqiya",
+      "supercategory": ""
+    },
+    {
+      "id": 43,
+      "name": "boss_card_luobeilag_regular",
+      "supercategory": ""
+    },
+    {
+      "id": 44,
+      "name": "boss_card_apophis_up",
+      "supercategory": ""
+    },
+    {
+      "id": 45,
+      "name": "boss_card_jidong_jijia_up",
+      "supercategory": ""
+    },
+    {
+      "id": 46,
+      "name": "boss_card_suobeike_up",
+      "supercategory": ""
+    },
+    {
+      "id": 47,
+      "name": "boss_card_babaluosa_up",
+      "supercategory": ""
+    },
+    {
+      "id": 48,
+      "name": "boss_card_luqiya_up",
+      "supercategory": ""
+    },
+    {
+      "id": 49,
+      "name": "boss_card_lundier_up",
+      "supercategory": ""
+    },
+    {
+      "id": 50,
+      "name": "boss_card_magema_up",
+      "supercategory": ""
+    },
+    {
+      "id": 51,
+      "name": "boss_card_abisi_yiwa_up",
+      "supercategory": ""
+    },
+    {
+      "id": 52,
+      "name": "boss_card_jinghe_zhongti_up",
+      "supercategory": ""
+    },
+    {
+      "id": 53,
+      "name": "boss_card_abisi_haila_up",
+      "supercategory": ""
+    },
+    {
+      "id": 54,
+      "name": "boss_card_abisi_siqila_up",
+      "supercategory": ""
+    },
+    {
+      "id": 55,
+      "name": "boss_card_abisi_habola_up",
+      "supercategory": ""
+    },
+    {
+      "id": 56,
+      "name": "boss_card_abisi_nakeya_up",
+      "supercategory": ""
+    },
+    {
+      "id": 57,
+      "name": "boss_card_zhuyan_up",
+      "supercategory": ""
+    },
+    {
+      "id": 60,
+      "name": "boss_card_huiming_chajiao_up",
+      "supercategory": ""
+    },
+    {
+      "id": 61,
+      "name": "boss_card_huiming_xingtian_up",
+      "supercategory": ""
+    },
+    {
+      "id": 62,
+      "name": "boss_card_feilian_up",
+      "supercategory": ""
+    },
+    {
+      "id": 63,
+      "name": "boss_card_yingzhao_up",
+      "supercategory": ""
+    },
+    {
+      "id": 64,
+      "name": "boss_card_zhendianqiu_alpha_up",
+      "supercategory": ""
+    },
+    {
+      "id": 65,
+      "name": "boss_card_huanxie_up",
+      "supercategory": ""
+    },
+    {
+      "id": 66,
+      "name": "boss_card_diyu_mount_up",
+      "supercategory": ""
+    },
+    {
+      "id": 67,
+      "name": "boss_card_hanweizhe_zhongpao_up",
+      "supercategory": ""
+    },
+    {
+      "id": 68,
+      "name": "boss_card_quanjue_zhiyan_up",
+      "supercategory": ""
+    },
+    {
+      "id": 69,
+      "name": "boss_card_huanghouchong_up",
+      "supercategory": ""
+    },
+    {
+      "id": 70,
+      "name": "boss_card_zaie_5_up",
+      "supercategory": ""
+    },
+    {
+      "id": 71,
+      "name": "boss_card_liebao_3_xianfeng_up",
+      "supercategory": ""
+    },
+    {
+      "id": 72,
+      "name": "boss_card_shenen_tiewei_up",
+      "supercategory": ""
+    },
+    {
+      "id": 73,
+      "name": "boss_card_gangzhong_zhinai_up",
+      "supercategory": ""
+    },
+    {
+      "id": 74,
+      "name": "boss_card_weilierduo_gamma_up",
+      "supercategory": ""
+    },
+    {
+      "id": 75,
+      "name": "boss_card_diyu_butterfly_up",
+      "supercategory": ""
+    },
+    {
+      "id": 76,
+      "name": "chest_interact_prompt",
+      "supercategory": ""
+    },
+    {
+      "id": 77,
+      "name": "chest_force_crack_button",
+      "supercategory": ""
+    },
+    {
+      "id": 78,
+      "name": "chest_force_key_confirm_button",
+      "supercategory": ""
+    },
+    {
+      "id": 79,
+      "name": "chest_interact_prompt_lundier",
+      "supercategory": ""
+    },
+    {
+      "id": 80,
+      "name": "chest_force_crack_button_red",
+      "supercategory": ""
+    },
+    {
+      "id": 81,
+      "name": "chest_force_crack_button_frame",
+      "supercategory": ""
+    },
+    {
+      "id": 82,
+      "name": "boss_card_respawning_label",
+      "supercategory": ""
+    },
+    {
+      "id": 83,
+      "name": "chest_interact_prompt_taiji",
+      "supercategory": ""
+    },
+    {
+      "id": 84,
+      "name": "chest_force_crack_button_red_warm",
+      "supercategory": ""
+    },
+    {
+      "id": 85,
+      "name": "chest_force_crack_button_red_text",
+      "supercategory": ""
+    },
+    {
+      "id": 86,
+      "name": "map_chest_void_stream_menu_entry",
+      "supercategory": ""
+    },
+    {
+      "id": 87,
+      "name": "map_chest_void_stream_detail_title",
+      "supercategory": ""
+    },
+    {
+      "id": 88,
+      "name": "map_chest_orange_teleport_button",
+      "supercategory": ""
+    },
+    {
+      "id": 89,
+      "name": "boss_card_mingchang_xuanya_regular",
+      "supercategory": ""
+    },
+    {
+      "id": 90,
+      "name": "boss_card_huiming_taotie_up",
+      "supercategory": ""
+    },
+    {
+      "id": 91,
+      "name": "map_void_stream_teleport_icon",
+      "supercategory": ""
+    },
+    {
+      "id": 92,
+      "name": "chest_interact_prompt_secret_cube",
+      "supercategory": ""
+    },
+    {
+      "id": 93,
+      "name": "chest_force_crack_button_white_text",
+      "supercategory": ""
+    }
+  ]
+}

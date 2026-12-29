@@ -1,0 +1,35 @@
+# Local Python environments and caches
+/.venv/
+/.python-runtime/
+__pycache__/
+*.py[cod]
+/.pytest_cache/
+/.mypy_cache/
+/.ruff_cache/
+
+# Personal runtime data, credentials, screenshots and automation settings
+/logs/
+/screenshots/
+/configs/
+/.agents/
+
+# Local Windows entry point and downloaded/release artifacts
+/*.lnk
+/*.exe
+/dist/
+/build/
+/pyappify_dist/
+/pyappify_release_notes.md
+/release_notes.md
+*.7z
+*.zip
+
+# Dependencies copied into the project by inline_ok_requirements during CI
+/ok/
+/pyappify/
+
+# Editor and OS metadata
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
