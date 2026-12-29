@@ -17,7 +17,16 @@ from ok.feature.FeatureSet import FeatureSet
 from tasks.bosses import BOSSES, boss_card_templates
 
 
+def _use_utf8_console():
+    """Keep Chinese diagnostics printable on Windows runners using legacy code pages."""
+    for stream in (sys.stdout, sys.stderr):
+        reconfigure = getattr(stream, "reconfigure", None)
+        if reconfigure is not None:
+            reconfigure(encoding="utf-8", errors="replace")
+
+
 def main():
+    _use_utf8_console()
     template_dir = ROOT / "assets" / "templates"
     files = sorted(template_dir.glob("*.png"))
     names = [p.name for p in files]
