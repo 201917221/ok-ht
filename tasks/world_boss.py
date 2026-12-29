@@ -230,7 +230,7 @@ class WorldBossTask(BaseTask):
             "直到Boss血条消失；击杀后立即传送到宝箱位置并强制开启。"
             "开箱后回到世界重新神临讨伐同一目标，持续循环直到手动停止。"
             "\n\n运行前请确保：宝箱位置已放置南音传送点；武器“孟章”位于3把武器的中间位置；"
-            "已装备武器“湮灭之星”；源器2装备霸体源器；确保坚毅共鸣。"
+            "已装备武器“湮灭之星”；源器2装备霸体源器；源器3装备磁暴；确保坚毅共鸣。"
         )
         self.default_config = {self.CONFIG_KEY_TARGET: DEFAULT_BOSS_NAME}
         self.config_description = {
