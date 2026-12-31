@@ -163,6 +163,11 @@ config = {
         "calculate_pc_exe_path": find_game_launcher,
     },
     "start_timeout": 120,
+    # Optional child session: run the game in a separate Windows session so
+    # automation never occupies the desktop's mouse and keyboard. The GUI shows
+    # a "Child Session" page when this key exists. The resolution must match
+    # the task's 2560x1440 capture coordinates and templates.
+    "child_session": {"resolution": [2560, 1440]},
     # Template matcher: split PNGs generated from ok_templates/ live here.
     "template_matching": {
         "template_folder": str(ROOT / "assets" / "templates"),
