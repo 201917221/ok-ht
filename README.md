@@ -150,7 +150,7 @@ git tag v0.1.0
 git push origin v0.1.0
 ```
 
-`pyappify.yml` 中的 `git_url` 是 `__REPOSITORY_URL__` 占位符，CI 会自动替换为当前公开 GitHub 仓库的 HTTPS 克隆地址；仓库必须公开且需要带版本标签。构建时 `inline_ok_requirements` 会把 `ok-script`/`pyappify` 及其必要组件放进发布包，并从发布副本的依赖列表中移除这两项；不要手工提交 CI 生成的 `ok/`、`pyappify/`。`deploy.txt` 只允许运行必需文件进入安装包，`tests/`、`ok_templates/`、`tools/` 和私人数据不会随安装包分发。
+`pyappify.yml` 中的 `git_url` 必须写真实公开仓库地址（当前为 `https://github.com/201917221/ok-ht.git`），不能保留占位符：PyAppify 打包后会在 `working/pyappify.yml` 保留该地址，启动器首次运行时会据此生成 `app.json`；占位符会导致自动更新检查失败。仓库必须公开且需要带版本标签。构建时 `inline_ok_requirements` 会把 `ok-script`/`pyappify` 及其必要组件放进发布包，并从发布副本的依赖列表中移除这两项；不要手工提交 CI 生成的 `ok/`、`pyappify/`。`deploy.txt` 只允许运行必需文件进入安装包，`tests/`、`ok_templates/`、`tools/` 和私人数据不会随安装包分发。
 
 提交前请确认 `git status --short` 中没有日志、配置、令牌或大体积测试外截图；公开仓库自身的源码和 `tests/fixtures/` 会包含游戏截图，请确认你愿意公开这些内容。
 

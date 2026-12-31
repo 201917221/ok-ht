@@ -1,13 +1,13 @@
-# The release workflow replaces __REPOSITORY_URL__ with this GitHub repository's
-# public HTTPS clone URL before invoking PyAppify. Keeping the placeholder in
-# source lets the same config work under any repository owner/name.
+# Public HTTPS clone URL used by the PyAppify launcher for version checks and
+# git-based updates. It must be the real repository URL: the packaged
+# working/pyappify.yml is read by the launcher at runtime.
 name: "ok-ht"
 uac: true
 keep_releases: 10
 
 profiles:
   - name: "release"
-    git_url: "__REPOSITORY_URL__"
+    git_url: "https://github.com/201917221/ok-ht.git"
     main_script: "start_gui.py"
     requires_python: "3.12"
     requirements: "requirements.txt"

@@ -106,7 +106,7 @@ class DependencyAndPackagingTests(unittest.TestCase):
             'name: "ok-ht"',
             "uac: true",
             'name: "release"',
-            'git_url: "__REPOSITORY_URL__"',
+            'git_url: "https://github.com/201917221/ok-ht.git"',
             'main_script: "start_gui.py"',
             'requires_python: "3.12"',
             'requirements: "requirements.txt"',
@@ -116,14 +116,15 @@ class DependencyAndPackagingTests(unittest.TestCase):
         ):
             self.assertIn(expected, text)
 
-    def test_release_workflow_pins_action_runs_tests_and_resolves_repository_url(self):
+    def test_release_workflow_pins_action_runs_tests_and_checks_packaged_configs(self):
         workflow = (ROOT / ".github" / "workflows" / "build.yml").read_text(encoding="utf-8")
         self.assertIn('tags:\n      - "v*"', workflow.replace("\r\n", "\n"))
         self.assertIn("python -m unittest discover -s tests -p \"test_*.py\" -v", workflow)
         self.assertIn("python tools/check_templates.py", workflow)
         self.assertIn("python -m ok.update.inline_ok_requirements", workflow)
         self.assertIn("__REPOSITORY_URL__", workflow)
-        self.assertIn("${{ github.server_url }}/${{ github.repository }}.git", workflow)
+        self.assertIn('$_.Name -eq "app.json"', workflow)
+        self.assertIn('$_.Name -eq "pyappify.yml"', workflow)
         self.assertRegex(workflow, r"ok-oldking/pyappify-action@[0-9a-f]{40}")
         self.assertIn("softprops/action-gh-release@v2", workflow)
         self.assertIn("files: pyappify_dist/*", workflow)

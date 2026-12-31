@@ -59,19 +59,6 @@ jobs:
           [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
           python -m ok.update.inline_ok_requirements --tag "$env:RELEASE_TAG"
 
-      - name: Resolve public repository URL for PyAppify
-        shell: pwsh
-        env:
-          REPOSITORY_URL: ${{ github.server_url }}/${{ github.repository }}.git
-        run: |
-          $path = "pyappify.yml"
-          $content = [System.IO.File]::ReadAllText($path, [System.Text.Encoding]::UTF8)
-          if (-not $content.Contains("__REPOSITORY_URL__")) {
-            throw "pyappify.yml is missing the __REPOSITORY_URL__ placeholder"
-          }
-          $content = $content.Replace("__REPOSITORY_URL__", $env:REPOSITORY_URL)
-          [System.IO.File]::WriteAllText($path, $content, [System.Text.UTF8Encoding]::new($false))
-
       - name: Build offline installer and portable ZIP
         id: package
         uses: ok-oldking/pyappify-action@b5cdc88a19d855e43e60810f1d93e1638f991323 # v1.1.12
@@ -90,11 +77,21 @@ jobs:
           $tmp = Join-Path $env:RUNNER_TEMP "pyappify-verify"
           if (Test-Path $tmp) { Remove-Item $tmp -Recurse -Force }
           Expand-Archive -LiteralPath $zip.FullName -DestinationPath $tmp -Force
-          $hits = Get-ChildItem $tmp -Recurse -File |
-            Select-String -Pattern "__REPOSITORY_URL__" -List
+          $configFiles = Get-ChildItem $tmp -Recurse -File |
+            Where-Object { $_.Name -eq "app.json" -or $_.Name -eq "pyappify.yml" }
+          if (-not $configFiles) { throw "no packaged app.json or pyappify.yml found" }
+          $hits = $configFiles | Select-String -Pattern "__REPOSITORY_URL__" -List
           if ($hits) {
             $hits | ForEach-Object { Write-Host "placeholder found in: $($_.Path)" }
             throw "packaged release still contains __REPOSITORY_URL__ placeholder"
+          }
+          $appJson = $configFiles | Where-Object { $_.Name -eq "app.json" } | Select-Object -First 1
+          if (-not $appJson) { throw "packaged release has no app.json" }
+          $appConfig = Get-Content -LiteralPath $appJson.FullName -Raw -Encoding UTF8 | ConvertFrom-Json
+          foreach ($profile in $appConfig.profiles) {
+            if (-not $profile.git_url -or $profile.git_url -notmatch '^https://github\.com/') {
+              throw "packaged app.json has an invalid git_url: $($profile.git_url)"
+            }
           }
           Write-Host "placeholder check passed: $($zip.Name)"
 
