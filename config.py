@@ -156,7 +156,10 @@ config = {
         "capture_method": ["WGC", "BitBlt_RenderFull", "BitBlt"],
         # Verified on the elevated game: foreground SendInput via Pynput
         # delivered Escape and mouse clicks; Genshin's window messages did not.
-        "interaction": "Pynput",
+        # A list also feeds the GUI connection-page dropdown; the first entry
+        # stays the default. Genshin/PostMessage remain selectable for
+        # experiments but are unverified against this client.
+        "interaction": ["Pynput", "Genshin", "PostMessage", "ForegroundPostMessage", "PyDirect"],
         "start_exe": True,
         # Resolve the installed bootstrapper without a machine-specific path.
         # Set OK_HT_GAME_LAUNCHER when the game is installed in a custom tree.
@@ -168,6 +171,19 @@ config = {
     # a "Child Session" page when this key exists. The resolution must match
     # the task's 2560x1440 capture coordinates and templates.
     "child_session": {"resolution": [2560, 1440]},
+    # Built-in ok-script features surfaced in the GUI (2027-01-01):
+    # - "plugin": shows the Plugins tab (plugin system).
+    # - "use_overlay": Win32 GDI debug overlay drawing matched boxes over the
+    #   game; the same switch also lives on the GUI connection page.
+    # - "adb": Android emulator/phone scanning. NOT enabled yet: ok-script's
+    #   refresh loop imports adbutils at the top of its try-block, so a missing
+    #   module aborts the whole refresh BEFORE the PC window scan and the GUI
+    #   then never finds the game. Set this to {} only after
+    #   `pip install ok-script[adb]` succeeds.
+    # - "ocr": default OCR engine for tasks and the Diagnosis benchmark. Same
+    #   pattern: leave None until the ocr extra (onnxocr) is installed.
+    "plugin": True,
+    "use_overlay": True,
     # Template matcher: split PNGs generated from ok_templates/ live here.
     "template_matching": {
         "template_folder": str(ROOT / "assets" / "templates"),
@@ -175,8 +191,15 @@ config = {
     },
     "onetime_tasks": [
         ["tasks.world_boss", "WorldBossTask"],
+        # Diagnosis benchmark task (frame rate / capture / OCR latency / CPU).
+        # Shows in the Tasks page; it needs the OCR engine installed to run.
+        ["ok.task.DiagnosisTask", "DiagnosisTask"],
     ],
-    "trigger_tasks": [],
+    # Trigger tasks power the Tasks page "Triggers" filter and run on a timer
+    # while no onetime task is active. Registered disabled by default.
+    "trigger_tasks": [
+        ["tasks.support_tasks", "SupportHeartbeatTask"],
+    ],
     "mcp": {
         "enabled": False,
         "port": 8765,

@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.1.2
+
+- 修复世界 Boss 启动等待阶段没有反馈的问题：等待世界 HUD 时每约 3 秒输出进度，按 Esc 5 次后仍未识别到世界 HUD 时保存 `ensure_world_hud_missing_after_esc`，60 秒超时前保存 `ensure_world_hud_timeout`；连续取帧失败仍保存 `ensure_world_no_frame`。
+- GUI 暴露更多 ok-script 内置功能：交互方式下拉列表（默认仍为 Pynput）、插件页、调试覆盖层、DiagnosisTask 诊断任务和默认关闭的心跳触发器；adb/ocr 在对应依赖安装前保持禁用。
+- 修复发布产物中的 PyAppify 仓库地址占位符：构建前替换 `__REPOSITORY_URL__`，并在打包后校验安装包/便携 ZIP 不再包含该占位符。
+- 离线回归 **101 项通过**，模板自检 85 个导出模板全部通过。
+
 ## v0.1.0
 
 - 首次公开发布：世界 Boss 无限循环自动化，支持选择目标 Boss、重生等待、点名技能循环与自动开箱。

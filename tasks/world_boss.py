@@ -360,20 +360,46 @@ class WorldBossTask(BaseTask):
     # ----------------------------------------------------------- recovery/steps
     def _ensure_world(self, timeout=60.0):
         """回到可操作的游戏世界；兼容已在地图、菜单、加载页或世界中的状态。"""
-        deadline = time.monotonic() + timeout
+        started = time.monotonic()
+        deadline = started + timeout
+        last_progress = started
         presses = 0
+        captured_missing = False
+        self.log_info("等待进入可操作的游戏世界：正在检查世界 HUD")
         while time.monotonic() < deadline:
             frame = self._fresh_frame(timeout=2.0)
             if frame is not None and self._hud_box(frame) is not None:
                 return True
+            if frame is None:
+                # 连续取不到帧说明窗口已消失/最小化（例如用户把游戏挪进子会话），
+                # 立即把最后一次画面存证并放弃本轮，避免静默按60秒Esc。
+                self.screenshot("ensure_world_no_frame")
+                raise RuntimeError(
+                    "连续两次无法捕获游戏画面（窗口可能被关闭、最小化或移到了其他会话）；"
+                    "已停止本轮并保存截图。"
+                )
             # 加载画面不要连续按键；稍等后若仍未到世界再按 Esc 返回。
             if presses < 5:
                 self._press("esc")
                 presses += 1
                 self.sleep(1.0)
+                if presses == 5 and not captured_missing:
+                    self.screenshot("ensure_world_hud_missing_after_esc")
+                    captured_missing = True
             else:
                 self.sleep(0.4)
-        raise RuntimeError("等待进入《幻塔》游戏世界超时，无法开始世界Boss传送任务。")
+            now = time.monotonic()
+            if now - last_progress >= 3.0:
+                last_progress = now
+                self.log_info(
+                    f"仍在等待游戏世界 HUD：已等待 {now - started:.1f} 秒，"
+                    f"已尝试 Esc {presses} 次；若一直停在登录/加载界面，请先在游戏内进入可操作世界。"
+                )
+        self.screenshot("ensure_world_hud_timeout")
+        raise RuntimeError(
+            "等待进入《幻塔》游戏世界超时，无法开始世界Boss传送任务；"
+            "已保存超时画面 ensure_world_hud_timeout。"
+        )
 
     def reset_to_start(self):
         self.log_info("恢复起始状态：确保处于游戏世界主界面")

@@ -2062,5 +2062,39 @@ class EndlessBossCycleTests(unittest.TestCase):
             WorldBossTask._recover_after_round_error(task, 9, RuntimeError("some minor error"))
 
 
+class EnsureWorldWaitFeedbackTests(unittest.TestCase):
+    def test_hud_timeout_logs_progress_and_saves_diagnostic_screenshots(self):
+        import tasks.world_boss as module
+
+        task = object.__new__(WorldBossTask)
+        clock = {"now": 0.0}
+        logs = []
+        screenshots = []
+        presses = []
+        task.log_info = lambda message: logs.append(message)
+        task._fresh_frame = lambda timeout=2.0: "frame"
+        task._hud_box = lambda frame: None
+        task._press = lambda key: presses.append(key)
+        task.screenshot = lambda name: screenshots.append(name)
+
+        def sleep(seconds):
+            clock["now"] += seconds
+
+        task.sleep = sleep
+        old_monotonic = module.time.monotonic
+        module.time.monotonic = lambda: clock["now"]
+        try:
+            with self.assertRaisesRegex(RuntimeError, "已保存超时画面 ensure_world_hud_timeout"):
+                WorldBossTask._ensure_world(task, timeout=10.0)
+        finally:
+            module.time.monotonic = old_monotonic
+
+        self.assertEqual(presses, ["esc"] * 5)
+        self.assertIn("ensure_world_hud_missing_after_esc", screenshots)
+        self.assertEqual(screenshots[-1], "ensure_world_hud_timeout")
+        self.assertTrue(any("仍在等待游戏世界 HUD" in line for line in logs))
+        self.assertTrue(any("已尝试 Esc 5 次" in line for line in logs))
+
+
 if __name__ == "__main__":
     unittest.main()

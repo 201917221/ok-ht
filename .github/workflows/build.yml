@@ -81,6 +81,23 @@ jobs:
           package_zip_format: "zip"
           add_version_name: true
 
+      - name: Verify packaged release has no placeholder left
+        shell: pwsh
+        run: |
+          [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
+          $zip = Get-ChildItem "pyappify_dist" -Filter *.zip | Select-Object -First 1
+          if (-not $zip) { throw "no portable zip found in pyappify_dist" }
+          $tmp = Join-Path $env:RUNNER_TEMP "pyappify-verify"
+          if (Test-Path $tmp) { Remove-Item $tmp -Recurse -Force }
+          Expand-Archive -LiteralPath $zip.FullName -DestinationPath $tmp -Force
+          $hits = Get-ChildItem $tmp -Recurse -File |
+            Select-String -Pattern "__REPOSITORY_URL__" -List
+          if ($hits) {
+            $hits | ForEach-Object { Write-Host "placeholder found in: $($_.Path)" }
+            throw "packaged release still contains __REPOSITORY_URL__ placeholder"
+          }
+          Write-Host "placeholder check passed: $($zip.Name)"
+
       - name: Upload package artifacts
         uses: actions/upload-artifact@v4
         with:

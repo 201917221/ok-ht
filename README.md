@@ -55,6 +55,16 @@ $env:OK_HT_GAME_LAUNCHER = 'D:\Games\HT\gameLauncher.exe'
 
 脚本不会领取邮件/活动奖励、拾取掉落、出售物品或修改账号设置。Boss 宝箱有约 1 分钟存在时间，脚本会尽快执行，但网络延迟、遮挡、其他玩家抢杀或游戏改版都可能导致单轮失败并进入下一轮。
 
+## GUI 内置功能开关（2027-01-01）
+
+- **交互方式下拉**：`config.py` 的 `windows.interaction` 现在是列表 `["Pynput", "Genshin", "PostMessage", "ForegroundPostMessage", "PyDirect"]`；GUI 连接页显示全部选项，第一项 Pynput 仍是本项目实测默认，其余仅供实验、未在本游戏验证。
+- **插件系统**：`config["plugin"] = True` 后 GUI 顶部出现“插件”页，可安装/管理 ok-script 插件。
+- **Overlay 悬浮框调试**：`config["use_overlay"] = True` 启用 Win32 GDI 悬浮层，在游戏画面上框出识别到的区域；连接页也有同名开关。
+- **安卓模拟器/手机捕获（暂未启用）**：曾按计划配置 `config["adb"] = {}`，但 ok-script 的设备刷新循环会在 try 块**开头**导入 `adbutils`，模块缺失时异常直接中断整次刷新，**排在后面的 PC 窗口扫描永远执行不到**，GUI 因此找不到游戏窗口（2027-01-01 实机日志复现）。已把 `adb` 从配置移除；联网装好 adb 扩展后再手动加回。
+- **内置 OCR（暂未启用）**：同理，`onnxocr` 未安装时也会在初始化路径报 `ModuleNotFoundError`；已移除 `config["ocr"]`，装好扩展后再启用。
+- **触发任务与诊断任务**：`trigger_tasks` 注册了默认关闭的「心跳触发器」（`tasks/support_tasks.py` 的 `SupportHeartbeatTask`，每 30 秒记录一次游戏窗口状态），任务页出现“触发器”分组；诊断任务 `ok.task.DiagnosisTask` 同时注册到一次性任务列表，可对帧率/截图/OCR 延迟/CPU 做基准测试。
+- **依赖**：`requirements.txt` 已升级为 `ok-script[default,qt,adb,ocr]==3.0.34`（adb=adbutils、ocr=onnxocr-ppocrv6）。当前机器离线未能安装这两个扩展，联网后请运行 `& ..\.venv\Scripts\python.exe -m pip install -r requirements.txt`，然后把 `"adb": {}`、`"ocr": {"default": {"lib": "onnxocr"}}` 加回 `config.py` 才能打开对应页面。
+
 ## 当前流程
 
 1. 确保世界界面，按 `M` 进入地图，点击固定坐标「前往海嘉德」`(720,1280)` 并等待至少 2 秒加载证据后确认回到世界。
@@ -84,6 +94,17 @@ $env:OK_HT_GAME_LAUNCHER = 'D:\Games\HT\gameLauncher.exe'
 | `deploy.txt` / `pyappify.yml` | 发布包文件白名单与 PyAppify 构建配置 |
 
 `logs/`、`screenshots/`、`configs/`、`.agents/`、虚拟环境、快捷方式和下载产物都属于本地数据，已被 `.gitignore` 排除。运行日志、MCP 连接文件含本机信息或访问令牌，**不要公开**。
+
+## 常见问题（用户报障速查）
+
+- **日志出现 `RuntimeError: 等待进入《幻塔》游戏世界超时` / `连续两次无法捕获游戏画面`：**
+  任务 60 秒内既没看到世界 HUD，甚至窗口都取不到帧。按顺序排查：
+  1. 游戏是否已登录并停在可操作的大世界（登录界面/选择角色界面会一直超时）；
+  2. 是否启用了「子会话」：子会话需要按连接页提示用 RDP 登录子会话、在子会话内启动并登录游戏，主程序才能接管；只勾选子会话但游戏仍在主会话，或子会话里没人登录，都会出现本错误（此时设备列表 `real_hwnd:0`、`connected` 抖动）。不确定就先关掉子会话，把游戏留在主会话前台重试；
+  3. 连接页是否显示已连接且分辨率 2560x1440；游戏不能最小化或被遮挡为 0 尺寸；
+  4. 等待期间每约3秒会输出“仍在等待游戏世界 HUD”进度，不再静默；取帧失败保存 `ensure_world_no_frame`，按 Esc 5 次后仍未识别世界 HUD 保存 `ensure_world_hud_missing_after_esc`，60 秒超时保存 `ensure_world_hud_timeout`。把对应截图和日志一起反馈，即可判断卡在登录页、加载页还是世界 HUD 识别失败。
+- **启动时弹出 `Failed to get version list: Git clone failed for __REPOSITORY_URL__`：**
+  这是 v0.1.1 安装包内的一个发布缺陷：打包配置里的仓库地址占位符没有被替换，PyAppify 的更新检查会克隆占位符地址并失败。**它只影响自动更新检查，不影响自动化任务本身**；新版本安装包已在 CI 增加「发布产物占位符泄漏检查」，构建时若发现占位符会直接失败。
 
 ## 开发与测试
 
